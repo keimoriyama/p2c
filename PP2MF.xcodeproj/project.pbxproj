@@ -1,0 +1,374 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+		000000000000000000000001 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PP2MFApp.swift;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000002 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000003 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Transactions.swift;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000004 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Inbox.swift;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000005 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ShareViewController.swift;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000006 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000007 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			path = App.entitlements;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000008 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			path = ShareExtension.entitlements;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000009 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = Config.xcconfig;
+			sourceTree = "<group>";
+		};
+
+		00000000000000000000000A = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			path = PP2MF.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+
+		00000000000000000000000B = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.app-extension;
+			path = PP2MFShare.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+
+		00000000000000000000000C = {
+			isa = PBXGroup;
+			children = (00000000000000000000000A, 00000000000000000000000B,);
+			sourceTree = "<group>";
+			name = Products;
+		};
+
+		00000000000000000000000D = {
+			isa = PBXGroup;
+			children = (000000000000000000000001, 000000000000000000000007, 000000000000000000000002,);
+			sourceTree = "<group>";
+			path = App;
+		};
+
+		00000000000000000000000E = {
+			isa = PBXGroup;
+			children = (000000000000000000000003, 000000000000000000000004,);
+			sourceTree = "<group>";
+			path = Shared;
+		};
+
+		00000000000000000000000F = {
+			isa = PBXGroup;
+			children = (000000000000000000000005, 000000000000000000000006, 000000000000000000000008,);
+			sourceTree = "<group>";
+			path = ShareExtension;
+		};
+
+		000000000000000000000010 = {
+			isa = PBXGroup;
+			children = (00000000000000000000000D, 00000000000000000000000E, 00000000000000000000000F, 000000000000000000000009, 00000000000000000000000C,);
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000011 = {
+			isa = PBXProject;
+			attributes = {LastUpgradeCheck = 2720; TargetAttributes = {000000000000000000000027 = {SystemCapabilities = {com.apple.ApplicationGroups.iOS = {enabled = 1; }; }; }; 00000000000000000000001C = {SystemCapabilities = {com.apple.ApplicationGroups.iOS = {enabled = 1; }; }; }; }; };
+			buildConfigurationList = 00000000000000000000002A;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			knownRegions = (ja, Base,);
+			mainGroup = 000000000000000000000010;
+			productRefGroup = 00000000000000000000000C;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (000000000000000000000027, 00000000000000000000001C,);
+		};
+
+		000000000000000000000012 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 1.0;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			GENERATE_INFOPLIST_FILE = YES;
+			PRODUCT_NAME = PP2MF;
+			PRODUCT_BUNDLE_IDENTIFIER = "$(PP2MF_BUNDLE_ID)";
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			INFOPLIST_KEY_CFBundleDisplayName = P2C;
+			INFOPLIST_KEY_SharedCSVGroup = "$(PP2MF_APP_GROUP)";
+			INFOPLIST_FILE = App/Info.plist;
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+		};
+		};
+
+		000000000000000000000013 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 1.0;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			GENERATE_INFOPLIST_FILE = YES;
+			PRODUCT_NAME = PP2MF;
+			PRODUCT_BUNDLE_IDENTIFIER = "$(PP2MF_BUNDLE_ID)";
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			INFOPLIST_KEY_CFBundleDisplayName = P2C;
+			INFOPLIST_KEY_SharedCSVGroup = "$(PP2MF_APP_GROUP)";
+			INFOPLIST_FILE = App/Info.plist;
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+		};
+		};
+
+		000000000000000000000014 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000012, 000000000000000000000013,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		000000000000000000000015 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 1.0;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			APPLICATION_EXTENSION_API_ONLY = YES;
+			GENERATE_INFOPLIST_FILE = YES;
+			INFOPLIST_FILE = ShareExtension/Info.plist;
+			CODE_SIGN_ENTITLEMENTS = ShareExtension/ShareExtension.entitlements;
+			PRODUCT_NAME = PP2MFShare;
+			PRODUCT_BUNDLE_IDENTIFIER = "$(PP2MF_BUNDLE_ID).share";
+			SKIP_INSTALL = YES;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+		};
+		};
+
+		000000000000000000000016 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 1.0;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			APPLICATION_EXTENSION_API_ONLY = YES;
+			GENERATE_INFOPLIST_FILE = YES;
+			INFOPLIST_FILE = ShareExtension/Info.plist;
+			CODE_SIGN_ENTITLEMENTS = ShareExtension/ShareExtension.entitlements;
+			PRODUCT_NAME = PP2MFShare;
+			PRODUCT_BUNDLE_IDENTIFIER = "$(PP2MF_BUNDLE_ID).share";
+			SKIP_INSTALL = YES;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+		};
+		};
+
+		000000000000000000000017 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000015, 000000000000000000000016,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		000000000000000000000018 = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000005;
+		};
+
+		000000000000000000000019 = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000003;
+		};
+
+		00000000000000000000001A = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000004;
+		};
+
+		00000000000000000000001B = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (000000000000000000000018, 000000000000000000000019, 00000000000000000000001A,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		00000000000000000000001C = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000017;
+			buildPhases = (00000000000000000000001B,);
+			dependencies = ();
+			name = PP2MFShare;
+			productName = PP2MFShare;
+			productReference = 00000000000000000000000B;
+			productType = "com.apple.product-type.app-extension";
+		};
+
+		00000000000000000000001D = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000011;
+			proxyType = 1;
+			remoteGlobalIDString = 00000000000000000000001C;
+			remoteInfo = PP2MFShare;
+		};
+
+		00000000000000000000001E = {
+			isa = PBXTargetDependency;
+			target = 00000000000000000000001C;
+			targetProxy = 00000000000000000000001D;
+		};
+
+		00000000000000000000001F = {
+			isa = PBXBuildFile;
+			fileRef = 00000000000000000000000B;
+			settings = {ATTRIBUTES = (RemoveHeadersOnCopy, CodeSignOnCopy, ); };
+		};
+
+		000000000000000000000020 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (00000000000000000000001F,);
+			runOnlyForDeploymentPostprocessing = 0;
+			name = "Embed App Extensions";
+			dstPath = "";
+			dstSubfolderSpec = 13;
+		};
+
+		000000000000000000000021 = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000001;
+		};
+
+		000000000000000000000022 = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000003;
+		};
+
+		000000000000000000000023 = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000004;
+		};
+
+		000000000000000000000024 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (000000000000000000000021, 000000000000000000000022, 000000000000000000000023,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		000000000000000000000025 = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000002;
+		};
+
+		000000000000000000000026 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (000000000000000000000025,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		000000000000000000000027 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000014;
+			buildPhases = (000000000000000000000024, 000000000000000000000026, 000000000000000000000020,);
+			dependencies = (00000000000000000000001E,);
+			name = PP2MF;
+			productName = PP2MF;
+			productReference = 00000000000000000000000A;
+			productType = "com.apple.product-type.application";
+		};
+
+		000000000000000000000028 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+		};
+			baseConfigurationReference = 000000000000000000000009;
+		};
+
+		000000000000000000000029 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+			SWIFT_COMPILATION_MODE = wholemodule;
+		};
+			baseConfigurationReference = 000000000000000000000009;
+		};
+
+		00000000000000000000002A = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000028, 000000000000000000000029,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 000000000000000000000011;
+}

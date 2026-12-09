@@ -1,0 +1,4 @@
+PP2MF_BUNDLE_ID = com.example.p2c
+PP2MF_APP_GROUP = group.$(PP2MF_BUNDLE_ID)
+PP2MF_CSV_KEYCHAIN_GROUP =
+#include? "Local.xcconfig"
